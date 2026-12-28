@@ -66,56 +66,128 @@
 
 DataPorium provides real-time and historical investment data covering US stock markets, ETFs, cryptocurrencies, foreign exchange, commodities, real estate, and macroeconomic indicators. The platform aggregates official public records, filings, and market data to deliver over 45,000 stocks, 81 exchanges, and detailed datasets on Congress trades, layoffs, patents, and more. Users can access the data via a REST API with 203 endpoints or an MCP server offering 46 AI tools. Plans include a free Explorer tier and a paid Premium subscription with AI credits.
 
-**Areas:** Company · Finance · Data · API · US Economy
+**Areas:** Finance · Data · US Economy · Stocks · ETFs · Crypto · Forex · Commodities · Congress Trades · Layoffs · Real Estate
 
 ## DataPorium on APIs.io
 
 Everything profiled for DataPorium is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/dataporium-tech/](https://apis.io/providers/dataporium-tech/)** — or go straight to one of the APIs or properties below.
 
-### APIs (42)
+### APIs (114)
 
 - [DataPorium Agriculture API](https://apis.io/apis/dataporium-tech/dataporium-tech-agriculture-api/) — The Agriculture API from DataPorium, for agriculture.
-- [DataPorium Banks API](https://apis.io/apis/dataporium-tech/dataporium-tech-banks-api/) — The Banks API from DataPorium, for banks.
-- [DataPorium Colleges API](https://apis.io/apis/dataporium-tech/dataporium-tech-colleges-api/) — The Colleges API from DataPorium, for colleges.
-- [DataPorium Commodity API](https://apis.io/apis/dataporium-tech/dataporium-tech-commodity-api/) — The Commodity API from DataPorium, for commodity.
 - [DataPorium Company Information API](https://apis.io/apis/dataporium-tech/dataporium-tech-company-information-api/) — The Company Information API from DataPorium, for company information.
 - [DataPorium Consumer Complaints API](https://apis.io/apis/dataporium-tech/dataporium-tech-consumer-complaints-api/) — The Consumer Complaints API from DataPorium, for consumer complaints.
 - [DataPorium Drug Approvals API](https://apis.io/apis/dataporium-tech/dataporium-tech-drug-approvals-api/) — The Drug Approvals API from DataPorium, for drug approvals.
-- [DataPorium Earnings & Events API](https://apis.io/apis/dataporium-tech/dataporium-tech-earnings-events-api/) — The Earnings & Events API from DataPorium, for earnings & events.
-- [DataPorium Economics API](https://apis.io/apis/dataporium-tech/dataporium-tech-economics-api/) — The Economics API from DataPorium, for economics.
-- [DataPorium Electricity Rates & Grid Prices API](https://apis.io/apis/dataporium-tech/dataporium-tech-electricity-rates-grid-prices-api/) — The Electricity Rates & Grid Prices API from DataPorium, for electricity rates & grid prices.
 - [DataPorium Employer Salaries API](https://apis.io/apis/dataporium-tech/dataporium-tech-employer-salaries-api/) — The Employer Salaries API from DataPorium, for employer salaries.
-- [DataPorium Facility Compliance & Emissions API](https://apis.io/apis/dataporium-tech/dataporium-tech-facility-compliance-emissions-api/) — The Facility Compliance & Emissions API from DataPorium, for facility compliance & emissions.
-- [DataPorium Financial Statements API](https://apis.io/apis/dataporium-tech/dataporium-tech-financial-statements-api/) — The Financial Statements API from DataPorium, for financial statements.
-- [DataPorium Flood Claims & Disasters API](https://apis.io/apis/dataporium-tech/dataporium-tech-flood-claims-disasters-api/) — The Flood Claims & Disasters API from DataPorium, for flood claims & disasters.
-- [DataPorium Forex API](https://apis.io/apis/dataporium-tech/dataporium-tech-forex-api/) — The Forex API from DataPorium, for forex.
 - [DataPorium Futures Positioning API](https://apis.io/apis/dataporium-tech/dataporium-tech-futures-positioning-api/) — The Futures Positioning API from DataPorium, for futures positioning.
 - [DataPorium Gas Prices API](https://apis.io/apis/dataporium-tech/dataporium-tech-gas-prices-api/) — The Gas Prices API from DataPorium, for gas prices.
-- [DataPorium Government Contracts API](https://apis.io/apis/dataporium-tech/dataporium-tech-government-contracts-api/) — The Government Contracts API from DataPorium, for government contracts.
 - [DataPorium Healthcare Providers API](https://apis.io/apis/dataporium-tech/dataporium-tech-healthcare-providers-api/) — The Healthcare Providers API from DataPorium, for healthcare providers.
 - [DataPorium Industries API](https://apis.io/apis/dataporium-tech/dataporium-tech-industries-api/) — The Industries API from DataPorium, for industries.
-- [DataPorium Industry Metrics API](https://apis.io/apis/dataporium-tech/dataporium-tech-industry-metrics-api/) — The Industry Metrics API from DataPorium, for industry metrics.
-- [DataPorium Insider Trades API](https://apis.io/apis/dataporium-tech/dataporium-tech-insider-trades-api/) — The Insider Trades API from DataPorium, for insider trades.
 - [DataPorium Layoffs API](https://apis.io/apis/dataporium-tech/dataporium-tech-layoffs-api/) — The Layoffs API from DataPorium, for layoffs.
-- [DataPorium Lobbying API](https://apis.io/apis/dataporium-tech/dataporium-tech-lobbying-api/) — The Lobbying API from DataPorium, for lobbying.
-- [DataPorium Local Economy API](https://apis.io/apis/dataporium-tech/dataporium-tech-local-economy-api/) — The Local Economy API from DataPorium, for local economy.
-- [DataPorium Market Hours API](https://apis.io/apis/dataporium-tech/dataporium-tech-market-hours-api/) — The Market Hours API from DataPorium, for market hours.
 - [DataPorium Mortgage Lending API](https://apis.io/apis/dataporium-tech/dataporium-tech-mortgage-lending-api/) — The Mortgage Lending API from DataPorium, for mortgage lending.
-- [DataPorium News API](https://apis.io/apis/dataporium-tech/dataporium-tech-news-api/) — The News API from DataPorium, for news.
-- [DataPorium Options Data API](https://apis.io/apis/dataporium-tech/dataporium-tech-options-data-api/) — The Options Data API from DataPorium, for options data.
-- [DataPorium Patents API](https://apis.io/apis/dataporium-tech/dataporium-tech-patents-api/) — The Patents API from DataPorium, for patents.
-- [DataPorium Politician Trades API](https://apis.io/apis/dataporium-tech/dataporium-tech-politician-trades-api/) — The Politician Trades API from DataPorium, for politician trades.
 - [DataPorium Private Fundraising API](https://apis.io/apis/dataporium-tech/dataporium-tech-private-fundraising-api/) — The Private Fundraising API from DataPorium, for private fundraising.
-- [DataPorium Quote API](https://apis.io/apis/dataporium-tech/dataporium-tech-quote-api/) — The Quote API from DataPorium, for quote.
-- [DataPorium Real Estate API](https://apis.io/apis/dataporium-tech/dataporium-tech-real-estate-api/) — The Real Estate API from DataPorium, for real estate.
-- [DataPorium Recalls API](https://apis.io/apis/dataporium-tech/dataporium-tech-recalls-api/) — The Recalls API from DataPorium, for recalls.
-- [DataPorium Shareholder Data API](https://apis.io/apis/dataporium-tech/dataporium-tech-shareholder-data-api/) — The Shareholder Data API from DataPorium, for shareholder data.
 - [DataPorium Short Interest API](https://apis.io/apis/dataporium-tech/dataporium-tech-short-interest-api/) — The Short Interest API from DataPorium, for short interest.
-- [DataPorium Stock Directory API](https://apis.io/apis/dataporium-tech/dataporium-tech-stock-directory-api/) — The Stock Directory API from DataPorium, for stock directory.
-- [DataPorium Stock Performance API](https://apis.io/apis/dataporium-tech/dataporium-tech-stock-performance-api/) — The Stock Performance API from DataPorium, for stock performance.
-- [DataPorium Trademarks API](https://apis.io/apis/dataporium-tech/dataporium-tech-trademarks-api/) — The Trademarks API from DataPorium, for trademarks.
 - [DataPorium Transportation API](https://apis.io/apis/dataporium-tech/dataporium-tech-transportation-api/) — The Transportation API from DataPorium, for transportation.
 - [DataPorium US Elections API](https://apis.io/apis/dataporium-tech/dataporium-tech-us-elections-api/) — The US Elections API from DataPorium, for us elections.
+- [DataPorium Active Real Estate For Sale API](https://apis.io/apis/dataporium-tech/dataporium-tech-active-real-estate-for-sale-api/) — The Active Real Estate For Sale API from DataPorium, for active real estate for sale.
+- [DataPorium Active Real Estate Pending API](https://apis.io/apis/dataporium-tech/dataporium-tech-active-real-estate-pending-api/) — The Active Real Estate Pending API from DataPorium, for active real estate pending.
+- [DataPorium Active Real Estate Rent API](https://apis.io/apis/dataporium-tech/dataporium-tech-active-real-estate-rent-api/) — The Active Real Estate Rent API from DataPorium, for active real estate rent.
+- [DataPorium Active Real Estate Sold API](https://apis.io/apis/dataporium-tech/dataporium-tech-active-real-estate-sold-api/) — The Active Real Estate Sold API from DataPorium, for active real estate sold.
+- [DataPorium Air Quality Index API](https://apis.io/apis/dataporium-tech/dataporium-tech-air-quality-index-api/) — The Air Quality Index API from DataPorium, for air quality index.
+- [DataPorium Airlines API](https://apis.io/apis/dataporium-tech/dataporium-tech-airlines-api/) — The Airlines API from DataPorium, for airlines.
+- [DataPorium Balance Sheet Statements API](https://apis.io/apis/dataporium-tech/dataporium-tech-balance-sheet-statements-api/) — The Balance Sheet Statements API from DataPorium, for balance sheet statements.
+- [DataPorium Balance Sheet Statements Summary API](https://apis.io/apis/dataporium-tech/dataporium-tech-balance-sheet-statements-summary-api/) — The Balance Sheet Statements Summary API from DataPorium, for balance sheet statements summary.
+- [DataPorium Banks and Credit Unions API](https://apis.io/apis/dataporium-tech/dataporium-tech-banks-and-credit-unions-api/) — The Banks and Credit Unions API from DataPorium, for banks and credit unions.
+- [DataPorium Building Permits API](https://apis.io/apis/dataporium-tech/dataporium-tech-building-permits-api/) — The Building Permits API from DataPorium, for building permits.
+- [DataPorium Business Segments API](https://apis.io/apis/dataporium-tech/dataporium-tech-business-segments-api/) — The Business Segments API from DataPorium, for business segments.
+- [DataPorium Cash Flow Statements API](https://apis.io/apis/dataporium-tech/dataporium-tech-cash-flow-statements-api/) — The Cash Flow Statements API from DataPorium, for cash flow statements.
+- [DataPorium Cash Flow Statements Summary API](https://apis.io/apis/dataporium-tech/dataporium-tech-cash-flow-statements-summary-api/) — The Cash Flow Statements Summary API from DataPorium, for cash flow statements summary.
+- [DataPorium Climate Risk Overview API](https://apis.io/apis/dataporium-tech/dataporium-tech-climate-risk-overview-api/) — The Climate Risk Overview API from DataPorium, for climate risk overview.
+- [DataPorium Clinical Trials API](https://apis.io/apis/dataporium-tech/dataporium-tech-clinical-trials-api/) — The Clinical Trials API from DataPorium, for clinical trials.
+- [DataPorium Commodity Price 1D API](https://apis.io/apis/dataporium-tech/dataporium-tech-commodity-price-1d-api/) — The Commodity Price 1D API from DataPorium, for commodity price 1d.
+- [DataPorium Commodity Price 5M API](https://apis.io/apis/dataporium-tech/dataporium-tech-commodity-price-5m-api/) — The Commodity Price 5M API from DataPorium, for commodity price 5m.
+- [DataPorium Company Logos API](https://apis.io/apis/dataporium-tech/dataporium-tech-company-logos-api/) — The Company Logos API from DataPorium, for company logos.
+- [DataPorium Crime Statistics API](https://apis.io/apis/dataporium-tech/dataporium-tech-crime-statistics-api/) — The Crime Statistics API from DataPorium, for crime statistics.
+- [DataPorium Demographics API](https://apis.io/apis/dataporium-tech/dataporium-tech-demographics-api/) — The Demographics API from DataPorium, for demographics.
+- [DataPorium Earnings & Events Calendar API](https://apis.io/apis/dataporium-tech/dataporium-tech-earnings-events-calendar-api/) — The Earnings & Events Calendar API from DataPorium, for earnings & events calendar.
+- [DataPorium Earnings Transcripts API](https://apis.io/apis/dataporium-tech/dataporium-tech-earnings-transcripts-api/) — The Earnings Transcripts API from DataPorium, for earnings transcripts.
+- [DataPorium Economic Metrics API](https://apis.io/apis/dataporium-tech/dataporium-tech-economic-metrics-api/) — The Economic Metrics API from DataPorium, for economic metrics.
+- [DataPorium Economy: Rates, Inflation and Trade API](https://apis.io/apis/dataporium-tech/dataporium-tech-economy-rates-inflation-and-trade-api/) — The Economy: Rates, Inflation and Trade API from DataPorium, for economy: rates, inflation and trade.
+- [DataPorium Education API](https://apis.io/apis/dataporium-tech/dataporium-tech-education-api/) — The Education API from DataPorium, for education.
+- [DataPorium Energy API](https://apis.io/apis/dataporium-tech/dataporium-tech-energy-api/) — The Energy API from DataPorium, for energy.
+- [DataPorium Environmental Hazards API](https://apis.io/apis/dataporium-tech/dataporium-tech-environmental-hazards-api/) — The Environmental Hazards API from DataPorium, for environmental hazards.
+- [DataPorium Exchange Holidays API](https://apis.io/apis/dataporium-tech/dataporium-tech-exchange-holidays-api/) — The Exchange Holidays API from DataPorium, for exchange holidays.
+- [DataPorium Exchange Trading Hours API](https://apis.io/apis/dataporium-tech/dataporium-tech-exchange-trading-hours-api/) — The Exchange Trading Hours API from DataPorium, for exchange trading hours.
+- [DataPorium Flood Insurance & Disasters API](https://apis.io/apis/dataporium-tech/dataporium-tech-flood-insurance-disasters-api/) — The Flood Insurance & Disasters API from DataPorium, for flood insurance & disasters.
+- [DataPorium FX Conversion Rates API](https://apis.io/apis/dataporium-tech/dataporium-tech-fx-conversion-rates-api/) — The FX Conversion Rates API from DataPorium, for fx conversion rates.
+- [DataPorium Gain/Loss Stock Performance API](https://apis.io/apis/dataporium-tech/dataporium-tech-gain-loss-stock-performance-api/) — The Gain/Loss Stock Performance API from DataPorium, for gain/loss stock performance.
+- [DataPorium General News API](https://apis.io/apis/dataporium-tech/dataporium-tech-general-news-api/) — The General News API from DataPorium, for general news.
+- [DataPorium Glassdoor Company Profiles API](https://apis.io/apis/dataporium-tech/dataporium-tech-glassdoor-company-profiles-api/) — The Glassdoor Company Profiles API from DataPorium, for glassdoor company profiles.
+- [DataPorium Glassdoor Historical Ratings API](https://apis.io/apis/dataporium-tech/dataporium-tech-glassdoor-historical-ratings-api/) — The Glassdoor Historical Ratings API from DataPorium, for glassdoor historical ratings.
+- [DataPorium Government Contracts, Lobbying and Patents API](https://apis.io/apis/dataporium-tech/dataporium-tech-government-contracts-lobbying-and-patents-api/) — The Government Contracts, Lobbying and Patents API from DataPorium, for government contracts, lobbying and patents.
+- [DataPorium Health API](https://apis.io/apis/dataporium-tech/dataporium-tech-health-api/) — The Health API from DataPorium, for health.
+- [DataPorium Healthcare Brand Revenue API](https://apis.io/apis/dataporium-tech/dataporium-tech-healthcare-brand-revenue-api/) — The Healthcare Brand Revenue API from DataPorium, for healthcare brand revenue.
+- [DataPorium Healthcare Company Revenue API](https://apis.io/apis/dataporium-tech/dataporium-tech-healthcare-company-revenue-api/) — The Healthcare Company Revenue API from DataPorium, for healthcare company revenue.
+- [DataPorium Healthcare Geographic Market Size API](https://apis.io/apis/dataporium-tech/dataporium-tech-healthcare-geographic-market-size-api/) — The Healthcare Geographic Market Size API from DataPorium, for healthcare geographic market size.
+- [DataPorium Healthcare Industry Market Size API](https://apis.io/apis/dataporium-tech/dataporium-tech-healthcare-industry-market-size-api/) — The Healthcare Industry Market Size API from DataPorium, for healthcare industry market size.
+- [DataPorium Healthcare Market Share API](https://apis.io/apis/dataporium-tech/dataporium-tech-healthcare-market-share-api/) — The Healthcare Market Share API from DataPorium, for healthcare market share.
+- [DataPorium Healthcare Therapy Market Size API](https://apis.io/apis/dataporium-tech/dataporium-tech-healthcare-therapy-market-size-api/) — The Healthcare Therapy Market Size API from DataPorium, for healthcare therapy market size.
+- [DataPorium Healthcare Unique Values API](https://apis.io/apis/dataporium-tech/dataporium-tech-healthcare-unique-values-api/) — The Healthcare Unique Values API from DataPorium, for healthcare unique values.
+- [DataPorium Housing Market API](https://apis.io/apis/dataporium-tech/dataporium-tech-housing-market-api/) — The Housing Market API from DataPorium, for housing market.
+- [DataPorium Income Statements API](https://apis.io/apis/dataporium-tech/dataporium-tech-income-statements-api/) — The Income Statements API from DataPorium, for income statements.
+- [DataPorium Income Statements Summary API](https://apis.io/apis/dataporium-tech/dataporium-tech-income-statements-summary-api/) — The Income Statements Summary API from DataPorium, for income statements summary.
+- [DataPorium Industry Classifications API](https://apis.io/apis/dataporium-tech/dataporium-tech-industry-classifications-api/) — The Industry Classifications API from DataPorium, for industry classifications.
+- [DataPorium Industry P/E Performance API](https://apis.io/apis/dataporium-tech/dataporium-tech-industry-p-e-performance-api/) — The Industry P/E Performance API from DataPorium, for industry p/e performance.
+- [DataPorium Industry Performance API](https://apis.io/apis/dataporium-tech/dataporium-tech-industry-performance-api/) — The Industry Performance API from DataPorium, for industry performance.
+- [DataPorium Insider Holdings Summary API](https://apis.io/apis/dataporium-tech/dataporium-tech-insider-holdings-summary-api/) — The Insider Holdings Summary API from DataPorium, for insider holdings summary.
+- [DataPorium Insider Transaction History API](https://apis.io/apis/dataporium-tech/dataporium-tech-insider-transaction-history-api/) — The Insider Transaction History API from DataPorium, for insider transaction history.
+- [DataPorium Insider Transactions API](https://apis.io/apis/dataporium-tech/dataporium-tech-insider-transactions-api/) — The Insider Transactions API from DataPorium, for insider transactions.
+- [DataPorium IPO Calendar API](https://apis.io/apis/dataporium-tech/dataporium-tech-ipo-calendar-api/) — The IPO Calendar API from DataPorium, for ipo calendar.
+- [DataPorium LinkedIn Company Profiles API](https://apis.io/apis/dataporium-tech/dataporium-tech-linkedin-company-profiles-api/) — The LinkedIn Company Profiles API from DataPorium, for linkedin company profiles.
+- [DataPorium LinkedIn Followers & Employees API](https://apis.io/apis/dataporium-tech/dataporium-tech-linkedin-followers-employees-api/) — The LinkedIn Followers & Employees API from DataPorium, for linkedin followers & employees.
+- [DataPorium LinkedIn Posts API](https://apis.io/apis/dataporium-tech/dataporium-tech-linkedin-posts-api/) — The LinkedIn Posts API from DataPorium, for linkedin posts.
+- [DataPorium Local Jobs and Pay API](https://apis.io/apis/dataporium-tech/dataporium-tech-local-jobs-and-pay-api/) — The Local Jobs and Pay API from DataPorium, for local jobs and pay.
+- [DataPorium M&A Transactions API](https://apis.io/apis/dataporium-tech/dataporium-tech-m-a-transactions-api/) — The M&A Transactions API from DataPorium, for m&a transactions.
+- [DataPorium M&A Transactions Filters API](https://apis.io/apis/dataporium-tech/dataporium-tech-m-a-transactions-filters-api/) — The M&A Transactions Filters API from DataPorium, for m&a transactions filters.
+- [DataPorium M&A Transactions Flat API](https://apis.io/apis/dataporium-tech/dataporium-tech-m-a-transactions-flat-api/) — The M&A Transactions Flat API from DataPorium, for m&a transactions flat.
+- [DataPorium M&A Transactions Reports API](https://apis.io/apis/dataporium-tech/dataporium-tech-m-a-transactions-reports-api/) — The M&A Transactions Reports API from DataPorium, for m&a transactions reports.
+- [DataPorium M&A Transactions Summary API](https://apis.io/apis/dataporium-tech/dataporium-tech-m-a-transactions-summary-api/) — The M&A Transactions Summary API from DataPorium, for m&a transactions summary.
+- [DataPorium Major Shareholders API](https://apis.io/apis/dataporium-tech/dataporium-tech-major-shareholders-api/) — The Major Shareholders API from DataPorium, for major shareholders.
+- [DataPorium Market Calendar API](https://apis.io/apis/dataporium-tech/dataporium-tech-market-calendar-api/) — The Market Calendar API from DataPorium, for market calendar.
+- [DataPorium Migration API](https://apis.io/apis/dataporium-tech/dataporium-tech-migration-api/) — The Migration API from DataPorium, for migration.
+- [DataPorium Neighborhood Profile API](https://apis.io/apis/dataporium-tech/dataporium-tech-neighborhood-profile-api/) — The Neighborhood Profile API from DataPorium, for neighborhood profile.
+- [DataPorium Official Rents API](https://apis.io/apis/dataporium-tech/dataporium-tech-official-rents-api/) — The Official Rents API from DataPorium, for official rents.
+- [DataPorium Options Calls & Puts API](https://apis.io/apis/dataporium-tech/dataporium-tech-options-calls-puts-api/) — The Options Calls & Puts API from DataPorium, for options calls & puts.
+- [DataPorium Politician Trades (US Congress) API](https://apis.io/apis/dataporium-tech/dataporium-tech-politician-trades-us-congress-api/) — The Politician Trades (US Congress) API from DataPorium, for politician trades (us congress).
+- [DataPorium Presentations API](https://apis.io/apis/dataporium-tech/dataporium-tech-presentations-api/) — The Presentations API from DataPorium, for presentations.
+- [DataPorium Press Releases API](https://apis.io/apis/dataporium-tech/dataporium-tech-press-releases-api/) — The Press Releases API from DataPorium, for press releases.
+- [DataPorium Property Tax API](https://apis.io/apis/dataporium-tech/dataporium-tech-property-tax-api/) — The Property Tax API from DataPorium, for property tax.
+- [DataPorium Quarterly Shareholders API](https://apis.io/apis/dataporium-tech/dataporium-tech-quarterly-shareholders-api/) — The Quarterly Shareholders API from DataPorium, for quarterly shareholders.
+- [DataPorium Quarterly Shareholders Summary API](https://apis.io/apis/dataporium-tech/dataporium-tech-quarterly-shareholders-summary-api/) — The Quarterly Shareholders Summary API from DataPorium, for quarterly shareholders summary.
+- [DataPorium Real Estate For Sale API](https://apis.io/apis/dataporium-tech/dataporium-tech-real-estate-for-sale-api/) — The Real Estate For Sale API from DataPorium, for real estate for sale.
+- [DataPorium Real Estate Off Market API](https://apis.io/apis/dataporium-tech/dataporium-tech-real-estate-off-market-api/) — The Real Estate Off Market API from DataPorium, for real estate off market.
+- [DataPorium Real Estate Pending API](https://apis.io/apis/dataporium-tech/dataporium-tech-real-estate-pending-api/) — The Real Estate Pending API from DataPorium, for real estate pending.
+- [DataPorium Real Estate Price Changes API](https://apis.io/apis/dataporium-tech/dataporium-tech-real-estate-price-changes-api/) — The Real Estate Price Changes API from DataPorium, for real estate price changes.
+- [DataPorium Real Estate Properties (search and detail) API](https://apis.io/apis/dataporium-tech/dataporium-tech-real-estate-properties-search-and-detail-api/) — The Real Estate Properties (search and detail) API from DataPorium, for real estate properties (search and detail).
+- [DataPorium Real Estate Rent API](https://apis.io/apis/dataporium-tech/dataporium-tech-real-estate-rent-api/) — The Real Estate Rent API from DataPorium, for real estate rent.
+- [DataPorium Real Estate Sold API](https://apis.io/apis/dataporium-tech/dataporium-tech-real-estate-sold-api/) — The Real Estate Sold API from DataPorium, for real estate sold.
+- [DataPorium Recalls and Vehicle Safety API](https://apis.io/apis/dataporium-tech/dataporium-tech-recalls-and-vehicle-safety-api/) — The Recalls and Vehicle Safety API from DataPorium, for recalls and vehicle safety.
+- [DataPorium Risk & Compliance API](https://apis.io/apis/dataporium-tech/dataporium-tech-risk-compliance-api/) — The Risk & Compliance API from DataPorium, for risk & compliance.
+- [DataPorium Screeners (broad research) API](https://apis.io/apis/dataporium-tech/dataporium-tech-screeners-broad-research-api/) — The Screeners (broad research) API from DataPorium, for screeners (broad research).
+- [DataPorium SEC Filings API](https://apis.io/apis/dataporium-tech/dataporium-tech-sec-filings-api/) — The SEC Filings API from DataPorium, for sec filings.
+- [DataPorium Sector P/E Performance API](https://apis.io/apis/dataporium-tech/dataporium-tech-sector-p-e-performance-api/) — The Sector P/E Performance API from DataPorium, for sector p/e performance.
+- [DataPorium Sector Performance API](https://apis.io/apis/dataporium-tech/dataporium-tech-sector-performance-api/) — The Sector Performance API from DataPorium, for sector performance.
+- [DataPorium Shareholders by Type API](https://apis.io/apis/dataporium-tech/dataporium-tech-shareholders-by-type-api/) — The Shareholders by Type API from DataPorium, for shareholders by type.
+- [DataPorium Shareholders Class API](https://apis.io/apis/dataporium-tech/dataporium-tech-shareholders-class-api/) — The Shareholders Class API from DataPorium, for shareholders class.
+- [DataPorium Shareholders Geography API](https://apis.io/apis/dataporium-tech/dataporium-tech-shareholders-geography-api/) — The Shareholders Geography API from DataPorium, for shareholders geography.
+- [DataPorium Shipping API](https://apis.io/apis/dataporium-tech/dataporium-tech-shipping-api/) — The Shipping API from DataPorium, for shipping.
+- [DataPorium Stock News API](https://apis.io/apis/dataporium-tech/dataporium-tech-stock-news-api/) — The Stock News API from DataPorium, for stock news.
+- [DataPorium Stock Price 1D API](https://apis.io/apis/dataporium-tech/dataporium-tech-stock-price-1d-api/) — The Stock Price 1D API from DataPorium, for stock price 1d.
+- [DataPorium Stock Price 5M API](https://apis.io/apis/dataporium-tech/dataporium-tech-stock-price-5m-api/) — The Stock Price 5M API from DataPorium, for stock price 5m.
+- [DataPorium Symbols List API](https://apis.io/apis/dataporium-tech/dataporium-tech-symbols-list-api/) — The Symbols List API from DataPorium, for symbols list.
+- [DataPorium X Followers API](https://apis.io/apis/dataporium-tech/dataporium-tech-x-followers-api/) — The X Followers API from DataPorium, for x followers.
+- [DataPorium X Posts API](https://apis.io/apis/dataporium-tech/dataporium-tech-x-posts-api/) — The X Posts API from DataPorium, for x posts.
+- [DataPorium X Profile API](https://apis.io/apis/dataporium-tech/dataporium-tech-x-profile-api/) — The X Profile API from DataPorium, for x profile.
 
 ### Published properties
 
@@ -159,36 +231,36 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 48.2** — developing · rubric 0.27.0 · scored 2026-12-23
+**Kin Score 45.5** — developing · rubric 0.43.0 · scored 2026-12-28
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.7 |
-| Contract quality | 48.9 |
+| Discoverability | 86.7 |
+| Contract quality | 43.1 |
 | Contract governance | 79.1 |
-| Operational transparency | 5.3 |
-| Developer ergonomics | 38.1 |
-| Access clarity | 50.5 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 37.2 |
+| Access clarity | 40.9 |
 
-**Agent readiness 35.1** — agent-ready
+**Agent readiness 39.5** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | unknown |
-| Reversibility Documented | — |
+| Reversibility Documented | na |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
-| Idempotency | — |
-| Error Semantics | derived (partial credit) |
-| OpenAPI Examples | verified |
+| Idempotency | na |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | na |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
@@ -196,8 +268,20 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 23.0** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/dataporium-tech/](https://apis.io/providers/dataporium-tech/).
 
