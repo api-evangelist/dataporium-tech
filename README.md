@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-DataPorium provides real-time and historical investment data covering US stock markets, ETFs, cryptocurrencies, foreign exchange, commodities, real estate, and macroeconomic indicators. The platform aggregates official public records, filings, and market data to deliver over 45,000 stocks, 81 exchanges, and detailed datasets on Congress trades, layoffs, patents, and more. Users can access the data via a REST API with 203 endpoints or an MCP server offering 46 AI tools. Plans include a free Explorer tier and a paid Premium subscription with AI credits.
+DataPorium provides real-time and historical investment data covering US stock markets, ETFs, cryptocurrencies, foreign exchange, commodities, real estate, and macroeconomic indicators. The platform aggregates official public records, filings, and market data to deliver over 45,000 stocks, 81 exchanges, and detailed datasets on Congress trades, layoffs, patents, and more. Users can access the data via a REST API with 203 endpoints or an MCP server offering 46 AI tools. Plans include a paid Premium subscription with AI credits.
 
 **Areas:** Finance · Data · US Economy · Stocks · ETFs · Crypto · Forex · Commodities · Congress Trades · Layoffs · Real Estate
 
@@ -193,11 +193,23 @@ Everything profiled for DataPorium is published on APIs.io rather than in this r
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [dataporium-tech-mcp.yml](https://apis.io/servers/dataporium-tech/dataporium-tech-mcp-yml/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [DataPorium Agentic Access](https://apis.io/agentic-access/dataporium-tech/dataporium-tech-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Dataporium Tech Context](https://apis.io/jsonld/dataporium-tech/dataporium-tech-context/)
 
 #### Governance rules (1)
 
@@ -231,29 +243,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 45.5** — developing · rubric 0.43.0 · scored 2026-12-28
+**Kin Score 42.4** — developing · rubric 0.43.0 · scored 2026-12-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 86.7 |
-| Contract quality | 43.1 |
-| Contract governance | 79.1 |
+| Discoverability | 78.3 |
+| Contract quality | 58.6 |
+| Contract governance | 22.0 |
 | Operational transparency | 4.8 |
 | Developer ergonomics | 37.2 |
-| Access clarity | 40.9 |
+| Access clarity | 42.6 |
 
-**Agent readiness 39.5** — agent-native
+**Agent readiness 34.8** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | na |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
-| Error Semantics | verified |
-| OpenAPI Examples | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -281,7 +293,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Per Operation Cost Declared | na |
 | Ratelimit Headers Declared | na |
 
-**Regulatory alignment 23.0** — Securities & Market Data
+**Regulatory alignment 19.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/dataporium-tech/](https://apis.io/providers/dataporium-tech/).
 
