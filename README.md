@@ -243,12 +243,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 42.4** — developing · rubric 0.43.0 · scored 2026-12-26
+**Kin Score 40.8** — developing · rubric 0.44.1 · scored 2026-12-29
 
 | Facet | Score |
 |---|---|
-| Discoverability | 78.3 |
-| Contract quality | 58.6 |
+| Discoverability | 86.7 |
+| Contract quality | 50.1 |
 | Contract governance | 22.0 |
 | Operational transparency | 4.8 |
 | Developer ergonomics | 37.2 |
@@ -264,8 +264,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
-| Error Semantics | derived (partial credit) |
-| OpenAPI Examples | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -293,7 +293,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Per Operation Cost Declared | na |
 | Ratelimit Headers Declared | na |
 
-**Regulatory alignment 19.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 23.0** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/dataporium-tech/](https://apis.io/providers/dataporium-tech/).
 
